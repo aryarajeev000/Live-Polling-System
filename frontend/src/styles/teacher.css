@@ -1,0 +1,98 @@
+.teacher-card {
+  background: white;
+  width:800px;
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.08);
+}
+
+.question-row {
+  display: flex;
+  gap: 20px;
+  margin-top: 24px;
+}
+
+.question-box {
+  flex: 3;
+}
+
+.question-box textarea {
+  width: 100%;
+  min-height: 100px;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  resize: none;
+}
+
+.timer-box {
+  flex: 1;
+}
+
+.timer-box select {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+}
+
+.options-section {
+  margin-top: 32px;
+}
+
+.option-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 12px;
+}
+
+.option-row input {
+  flex: 2;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+}
+
+.radio-group {
+  display: flex;
+  gap: 12px;
+  color: var(--text-muted);
+}
+
+.add-option-btn {
+  margin-top: 12px;
+  background: transparent;
+  color: var(--primary);
+  border: none;
+  font-weight: 600;
+}
+
+.teacher-footer {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 32px;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .teacher-card {
+    width: 100%;
+  }
+
+  .question-row {
+    flex-direction: column;
+  }
+
+  .option-row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+.radio-group.disabled {
+  opacity: 0.5;
+  pointer-events: none;
+}
+

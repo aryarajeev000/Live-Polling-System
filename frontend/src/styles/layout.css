@@ -1,0 +1,35 @@
+.page-center {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 24px;
+  background: var(--bg-light);
+}
+
+/* Generic card used across app */
+.card {
+  background: var(--bg-white);
+  padding: 32px;
+  width: 420px;
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+/* Used for larger cards like Welcome screen */
+.welcome-card {
+  background: var(--bg-white);
+  padding: 40px;
+  width: 720px;
+  border-radius: 16px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.08);
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+  .card,
+  .welcome-card {
+    width: 100%;
+    padding: 24px;
+  }
+}

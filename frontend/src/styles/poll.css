@@ -1,0 +1,60 @@
+/* Poll option (vote / result row) */
+.option {
+  border: 1.5px solid var(--border);
+  border-radius: 10px;
+  padding: 14px 16px;
+  margin-bottom: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  background: white;
+}
+
+.option:hover {
+  border-color: var(--primary);
+  background: #f5f3ff;
+}
+
+/* Disabled option (after voting) */
+.option.disabled {
+  opacity: 0.6;
+  pointer-events: none;
+}
+
+/* Progress bar container */
+.progress {
+  height: 8px;
+  background: #eef2ff;
+  border-radius: 999px;
+  margin-top: 6px;
+  overflow: hidden;
+}
+
+/* Filled progress bar */
+.progress-fill {
+  height: 100%;
+  background: var(--primary);
+  border-radius: 999px;
+  transition: width 0.3s ease;
+}
+
+/* Mobile polish */
+@media (max-width: 480px) {
+  .option {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+  }
+}
+
+.option.correct {
+  border-color: #16a34a;
+  background: #dcfce7;
+}
+
+.option.wrong {
+  border-color: #dc2626;
+  background: #fee2e2;
+}
