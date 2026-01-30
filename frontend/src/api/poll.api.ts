@@ -1,4 +1,4 @@
-const API_URL = "http://localhost:5000/api";
+const API_URL = "https://live-polling-system-ba26.onrender.com/api";
 const TEACHER_SECRET = "intervue-teacher-secret";
 
 export interface CreatePollOption {
